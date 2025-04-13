@@ -17,4 +17,4 @@
 5. Система подтверждает успех или сообщает об ошибке.
 
 ## Диаграммы Use Case
-См. диаграммы Use Case в разделе [Спецификация проекта]().
+См. диаграммы Use Case в разделе [Спецификация проекта](https://github.com/fpmi-tp2025/tpmp-gr12-lab4-Agajan2005/wiki/Project‐Specification).
