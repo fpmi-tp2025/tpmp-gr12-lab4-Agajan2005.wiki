@@ -8,5 +8,5 @@ CountryApp — это консольное приложение на языке 
 - [Функциональные требования](Functional-Requirements)
 - [Спецификация проекта](Project‐Specification)
 - [Дополнительная спецификация](Additional-Specification)
-- [Схема базы данных]()
+- [Схема базы данных](Database-Schema)
 - [Презентация проекта]()
