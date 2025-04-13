@@ -9,4 +9,4 @@ CountryApp — это консольное приложение на языке 
 - [Спецификация проекта](Project‐Specification)
 - [Дополнительная спецификация](Additional-Specification)
 - [Схема базы данных](Database-Schema)
-- [Презентация проекта]()
+- [Презентация проекта](Project‐Presentation)
